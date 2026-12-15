@@ -40,9 +40,12 @@ de negocio utilizando la base de datos `Ventas_Tech_DB`.
 
 
 
-### Pre-entrega 05 — Por definir
+### Pre-entrega 05 — Consultas con JOINs para el proyecto
 
 **Objetivo:**
+Integrar información de diferentes tablas de la base de datos
+`Ventas_Tech_DB` para enriquecer el análisis comercial y preparar
+los datos para su posterior utilización en Power BI.
 
 
 ### Pre-entrega 06 — Por definir
