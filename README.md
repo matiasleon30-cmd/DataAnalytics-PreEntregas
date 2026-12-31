@@ -48,9 +48,12 @@ Integrar información de diferentes tablas de la base de datos
 los datos para su posterior utilización en Power BI.
 
 
-### Pre-entrega 06 — Por definir
+### Pre-entrega 06 — Pipeline ETL con Power Query y M
 
 **Objetivo:**
+Construir un pipeline ETL para TechStore utilizando Power BI
+y Power Query, transformando datos crudos en información
+limpia y confiable para el análisis de negocio.
 
 
 ### Pre-entrega 07 — Por definir
